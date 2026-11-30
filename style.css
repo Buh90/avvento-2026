@@ -31,7 +31,7 @@ body {
   min-height: 100vh;
   font-family: var(--font-testo);
   color: var(--crema);
-  background-color: var(--verde-notte);
+  background-color: var(--verde-bosco);
   background-image: radial-gradient(
     ellipse at top,
     var(--verde-bosco),
