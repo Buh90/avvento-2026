@@ -20,12 +20,12 @@ const GIORNI = [
   {
     day: 2,
     image: "images/giorno-02.jpg",
-    text: "INSERISCI QUI IL TESTO DEL GIORNO 2",
+    text: "«La tua schiena?» gli fece eco Pimpy, un piccolo elfo con il cappello che gli scivolava sempre sulle orecchie. «Proprio così» rispose Babbo Natale sconsolato. «Il mio fisico non è più quello di cinquecento anni fa. Sto invecchiando, e quest’anno è peggio del solito. Credo proprio che non ce la farò a guidare la slitta per la consegna dei regali.» «Cosa?!» esclamarono gli elfi tutti insieme. «Ma i regali vanno consegnati a tutti i costi. Come facciamo adesso?»\n«Quello che avrei dovuto fare già qualche anno fa. Serve un sostituto.»",
   },
   {
     day: 3,
     image: "images/giorno-03.jpg",
-    text: "INSERISCI QUI IL TESTO DEL GIORNO 3",
+    text: "Gli elfi erano increduli. Mai avrebbero pensato che Babbo Natale, un giorno, non sarebbe più stato in grado di consegnare i regali. Per loro era la normalità, come il sole che sorge al mattino, e davano per scontato che nulla sarebbe mai cambiato. «E come si trova un sostituto?» chiese Gnammy, un elfo goffo e grassottello, «non possiamo mica mettere un annuncio?»\nBabbo Natale sorrise e rispose: «e invece è proprio ciò che faremo.»",
   },
   {
     day: 4,
