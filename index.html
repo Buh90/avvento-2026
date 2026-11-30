@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avvento 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Contenuto principale: viene reso "inerte" mentre la card è aperta -->
+  <main id="contenuto-principale" class="pagina">
+    <header class="intestazione">
+      <h1>Avvento 2026</h1>
+      <!-- SOTTOTITOLO: modifica liberamente il testo qui sotto -->
+      <p class="sottotitolo">Ogni giorno, fino a Natale, una piccola sorpresa.</p>
+    </header>
+
+    <!-- Le 24 caselle vengono create da script.js -->
+    <ol id="griglia" class="griglia" aria-label="Caselle del calendario dell'Avvento"></ol>
+  </main>
+
+  <!-- Card in primo piano (nascosta finché non si apre una casella) -->
+  <div id="sovrapposizione" class="sovrapposizione" hidden>
+    <div class="finestra" role="dialog" aria-modal="true" aria-labelledby="carta-titolo">
+      <button type="button" id="chiudi" class="chiudi" aria-label="Chiudi la card">&times;</button>
+
+      <div class="scena">
+        <div id="carta" class="carta">
+          <!-- Fronte: immagine -->
+          <div id="fronte" class="faccia fronte">
+            <img id="carta-immagine" alt="">
+            <span id="carta-numero" class="segnaposto" aria-hidden="true"></span>
+          </div>
+          <!-- Retro: testo -->
+          <div id="retro" class="faccia retro" aria-hidden="true">
+            <div class="retro-testo">
+              <h2 id="carta-titolo"></h2>
+              <p id="carta-testo"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" id="gira" class="gira">Mostra il testo</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
