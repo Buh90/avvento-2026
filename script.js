@@ -30,7 +30,7 @@ const GIORNI = [
   {
     day: 4,
     image: "images/giorno-04.jpg",
-    text: "INSERISCI QUI IL TESTO DEL GIORNO 4",
+    text: "«Un annuncio non va bene, signor Natale» disse Pimpy. «I bambini potrebbero leggerlo per errore e scoprire così che non sarai tu a portare loro i regali. Sarebbe una tragedia!»\n«Suvvia Pimpy», lo redarguì bonario Babbo Natale, «non dirmi che hai scordato cosa può fare la magia del Natale. Faremo in modo che l’annuncio sia visibile solo ai candidati più promettenti, nessun bambino lo scoprirà.»",
   },
   {
     day: 5,
