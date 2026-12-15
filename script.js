@@ -120,7 +120,7 @@ const GIORNI = [
   {
     day: 22,
     image: "images/giorno-22.jpg",
-    text: "Con la rinuncia dell’ultimo candidato ogni speranza morì. Babbo Natale e i sui elfi non erano riusciti a trovare un sostituto e quell’anno consegnare i regali sarebbe stato impossibile. Tutti erano sconsolati e senza idee, rassegnati al fatto che per la prima volta nella storia i bambini non avrebbero ricevuto i loro regali. Tutti tranne Pimpy, che arrossendo di timidezza e tirando la manica di Babbo Natale gli sussurrò le stesse parole che si era sentito rivolgere il giorno prima: «Non dirmi che hai scordato cosa può fare la magia del Natale.»",
+    text: "Con la rinuncia dell’ultimo candidato ogni speranza morì. Babbo Natale e i sui elfi non erano riusciti a trovare un sostituto e quell’anno consegnare i regali sarebbe stato impossibile. Tutti erano sconsolati e senza idee, rassegnati al fatto che per la prima volta nella storia i bambini non avrebbero ricevuto i loro regali. Tutti tranne Pimpy, che arrossendo di timidezza e tirando la manica di Babbo Natale gli sussurrò all'orecchio le stesse parole che si era sentito rivolgere il giorno prima: «Non dirmi che hai scordato cosa può fare la magia del Natale.»",
   },
   {
     day: 23,
